@@ -1,0 +1,58 @@
+#workspace {
+        display: flex;
+        flex-direction: column;
+        height: 95vh;
+        align-items: center;
+        position: relative;
+        gap: 2vh;
+}
+
+#searching {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin-top: 1rem;
+        position: relative;
+}
+
+#searching input {
+        height: 2rem;
+        width: 24rem;
+        background-color: rgba(255, 255, 255, 0.2);
+        border: none;
+        border-radius: 1rem;
+        padding-left: 2rem;
+        color: #fff;
+}
+
+#searching p {
+        font-size: 1.2rem;
+        position: absolute;
+        left: 0.5rem;
+        cursor: pointer;
+        user-select: none;
+        margin: 0;
+}
+
+#workspaceWallpaper img {
+        height: 75vh;
+        width: 80vw;
+}
+
+#appBar {
+    position: absolute;
+    bottom: 1rem;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 1rem;
+}
+
+#appBar ul {
+    display: flex;
+    gap: 1rem;
+    cursor: pointer;
+    width: auto;
+    height: 7vh;
+    padding: 0.5rem;
+    justify-content: center;
+    align-items: center;
+}
